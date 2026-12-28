@@ -1,0 +1,12 @@
+---
+blank_issues_enabled: false
+contact_links:
+  - name: Security vulnerability
+    url: https://github.com/FERRAHmohamed-amine/desktop-tutorial/security/advisories/new
+    about: Report security issues privately instead of opening a public issue.
+  - name: Troubleshooting guide
+    url: https://github.com/FERRAHmohamed-amine/desktop-tutorial/blob/main/docs/troubleshooting.md
+    about: Check common fixes for Git, GitHub Desktop, and GitHub Pages problems.
+  - name: Contributor Covenant
+    url: https://github.com/FERRAHmohamed-amine/desktop-tutorial/blob/main/CODE_OF_CONDUCT.md
+    about: Review the community expectations before participating in discussions.

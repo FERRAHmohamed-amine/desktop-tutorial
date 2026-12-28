@@ -1,0 +1,36 @@
+{
+  "name": "desktop-tutorial",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Interactive Git & GitHub Desktop tutorial dashboard and open-source learning workspace.",
+  "keywords": [
+    "git",
+    "github-desktop",
+    "tutorial",
+    "cheat-sheet",
+    "conventional-commits",
+    "learning",
+    "static-site"
+  ],
+  "homepage": "https://ferrahmohamed-amine.github.io/desktop-tutorial/",
+  "bugs": {
+    "url": "https://github.com/FERRAHmohamed-amine/desktop-tutorial/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/FERRAHmohamed-amine/desktop-tutorial.git"
+  },
+  "license": "MIT",
+  "author": "FERRAH Mohamed Amine",
+  "type": "module",
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "scripts": {
+    "start": "node scripts/serve.mjs",
+    "serve": "node scripts/serve.mjs",
+    "lint": "node scripts/validate.mjs",
+    "test": "node scripts/smoke.mjs",
+    "check": "npm run lint && npm test"
+  }
+}
